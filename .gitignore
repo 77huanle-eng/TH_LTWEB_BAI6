@@ -1,0 +1,17 @@
+# .gitignore for ASP.NET Core Web API
+bin/
+obj/
+.vs/
+*.user
+*.suo
+.DS_Store
+
+# EF Core
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Environment settings
+appsettings.Development.json
